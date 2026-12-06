@@ -93,6 +93,10 @@ html.has-scroll-reveal .scroll-reveal.is-visible{opacity:1;translate:0 0}
 .video-launch .play-button{z-index:1}
 .video-thumb iframe{position:relative;z-index:2}
 
+.icon-arrow{display:inline-block;width:12px;height:12px;overflow:visible;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.08em;flex:none}
+.play-button{padding-left:0}
+.play-button .icon-play{display:block;width:14px;height:14px;fill:currentColor;translate:1px 0}
+
 /* Final small-screen layout refinements. */
 @media(max-width:760px){
   .site-header{height:68px;padding-inline:20px}
