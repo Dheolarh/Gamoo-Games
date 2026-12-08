@@ -36,7 +36,8 @@
 .member-card{aspect-ratio:.9/1}
 @media(max-width:900px){.member-card{aspect-ratio:.9/1}}
 @media(max-width:620px){.member-card{aspect-ratio:.78/1}}
-.team-grid{width:100%;max-width:none;margin:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.team-grid{width:100%;max-width:none;margin:0;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+@media(max-width:1100px){.team-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .member-card-person .member-card-photo{object-position:center 25%}
 .member-card-person .member-card-overlay{padding:12px 12px 10px}
 .member-card-person .member-bio{-webkit-line-clamp:1;margin:4px 0 5px;font-size:9px}
@@ -136,7 +137,7 @@ html.has-scroll-reveal .scroll-reveal.is-visible{opacity:1;translate:0 0}
   .santa-card-info>span{font-size:8px}
   .santa-card-info h3{font-size:15px}
   .santa-card-info p{font-size:9px;line-height:1.45}
-  .team-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:9px}
+  .team-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
   .member-card-photo{aspect-ratio:.82/1}
   .member-card-overlay,.member-card-person .member-card-overlay{padding:10px 9px}
   .member-card h3,.member-card-feature h3{font-size:14px;overflow-wrap:anywhere}
