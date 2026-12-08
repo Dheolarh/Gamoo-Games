@@ -48,10 +48,10 @@
 .member-card{display:flex;flex-direction:column;aspect-ratio:auto;overflow:hidden}
 .member-card-photo{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:.92/1;flex:0 0 auto;object-fit:cover;object-position:center 35%}
 .member-card-person .member-card-photo{object-position:center 25%}
-.member-card-overlay{position:relative;inset:auto;flex:1 0 auto;padding:14px 14px 12px;background:#151111;border:0;border-top:2px solid var(--red);backdrop-filter:none}
+.member-card-overlay{position:relative;inset:auto;width:100%;display:flex;flex-direction:column;flex:1 0 auto;padding:14px 14px 12px;background:#151111;border:0;border-top:2px solid var(--red);backdrop-filter:none}
 .member-card .member-bio,.member-card-person .member-bio{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-height:0;margin:6px 0 8px;font-size:10px}
 .member-card-person .member-card-overlay{padding:14px 14px 12px}
-.member-card-person .member-socials{margin-top:7px}
+.member-card-person .member-socials{margin-top:auto;padding-top:7px}
 @media(max-width:620px){.member-card-overlay,.member-card-person .member-card-overlay{padding:11px 10px 10px}.member-card .member-bio,.member-card-person .member-bio{font-size:9px}}
 
 /* Ambient light and restrained gloss to give the dark layout more depth. */
